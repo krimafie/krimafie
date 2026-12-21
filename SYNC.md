@@ -16,3 +16,7 @@
 이전 버전에 내보내기 버튼이 없다면 기존 페이지에서 브라우저 개발자 도구의 Application → Local Storage에서 greenStudy1 값을 복사해 UTF-8 텍스트 파일 green-study.json으로 저장하세요. 기존 페이지의 저장소에 접근할 수 없는 경우에는 이전 기록을 자동으로 복구할 수 없습니다. 백업은 개인 파일로 보관하세요.
 
 PDF는 서버에 올리지 않습니다. 원본은 각 기기에서 직접 선택하세요. 개인용 앱은 배포한 시점의 버전으로 유지됩니다. 업데이트할 때는 동일한 프로젝트에서 Code.gs를 교체하고 배포 관리에서 기존 배포를 새 버전으로 수정하세요.
+
+## 선택 사항 · 공개 웹사이트 켜기
+
+자동 동기화만 원하면 이 단계는 건너뛰세요. 저장소 관리자가 [Pages 설정](https://github.com/krimafie/krimafie/settings/pages)에서 Source 항목을 Deploy from a branch로 설정한 다음 main 브랜치와 / (root)를 선택하고 Save를 누릅니다. 게시 작업이 끝나면 같은 화면의 Visit site에서 주소를 확인합니다. 공개 주소에서는 기기별로 따로 저장됩니다.
