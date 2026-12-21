@@ -16,7 +16,7 @@ function syncStudy(request) {
       for (const [name, pair] of Object.entries(request.patch)) {
         const [before, value] = pair
         const valid = (/^notes\.[0-9]$/.test(name) && typeof value === 'string' && value.length <= 2000)
-          || (/^(answers\.[0-9]-[0-9]|read\.[0-5]-[0-5]-\d{1,3})$/.test(name) && typeof value === 'boolean')
+          || (/^(answers\.[0-9]-[0-9]{1,2}|read\.[0-5]-[0-5]-\d{1,3})$/.test(name) && typeof value === 'boolean')
           || (name === 'day' && Number.isInteger(value) && value >= 0 && value < 10)
         if (!valid) throw Error('기록 형식을 확인하세요. 메모는 2,000자까지 저장됩니다.')
         const old = JSON.parse(current[name] || 'null')
