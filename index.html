@@ -1,0 +1,1633 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>초록노트 · 조경기사 필기</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#183f34;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}main{width:min(1100px,92%);margin:auto;padding-bottom:60px}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:84px}strong{font-size:22px;letter-spacing:-1px}small,p{color:#54685f}button,textarea{font:inherit;color:inherit;background:white;border:1px solid #d7e1d8;border-radius:12px;padding:12px 16px}button{cursor:pointer;font-weight:600}button:hover{border-color:#40785e}button:focus-visible{outline:3px solid #d38a33}#hero{background:#124838;color:#fff;border-radius:24px;overflow:hidden;position:relative;padding:36px 4%}svg{position:absolute;right:0;bottom:0;height:100%;width:52%}#hero div{position:relative}h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(28px,3.5vw,42px);letter-spacing:-2px;margin:7px 0}#hero span{color:#daedba;font-weight:600}#hero p{color:#eff5e8;margin:0}section{display:grid;grid-template-columns:290px 1fr;gap:24px;margin:24px 0;align-items:start}aside,article{padding:26px;background:white;border:1px solid #e2e6dd;border-radius:20px}article{padding:32px}aside button,#choices button{display:flex;align-items:center;text-align:left;width:100%;gap:12px;margin-top:8px}aside button{border-color:transparent;padding:11px}i{font:600 13px system-ui;background:#edf1e8;padding:7px;border-radius:9px;color:#47694b}.active,.primary{background:#185640;color:white}.active i{background:#d8ecad}progress{width:100%;accent-color:#428657;height:10px;margin:14px 0}label,b{font-weight:700}label{display:block;margin-bottom:8px}textarea{width:100%;resize:vertical}.tag{font-size:13px;color:#447058;font-weight:bold;letter-spacing:1px}h2{margin-top:6px;letter-spacing:-1px}.tip{background:#f2f5e8;padding:16px;border-radius:12px;margin:18px 0}hr{border:0;border-top:1px solid #e4e8df;margin:24px 0}details{margin-top:18px}summary{cursor:pointer;font-weight:600}#choices button:disabled{opacity:1;cursor:default}.yes{background:#e2f3df;border-color:#549865}.no{background:#fff0e7;border-color:#c67349}footer{flex-wrap:wrap}#warn{color:#973d21}
+@media(max-width:760px){section{display:flex;flex-direction:column;gap:14px;margin-top:14px}aside,article{width:100%;padding:18px}nav{display:flex;overflow:auto}aside button{white-space:nowrap;margin:0;padding:8px;font-size:14px;gap:6px}progress{margin:5px 0}#hero{padding:22px 20px 96px}svg{height:110px;width:100%}header small{display:none}header{height:70px}header button{padding:8px}h2{font-size:21px}}
+
+#library{margin-bottom:22px;padding:clamp(16px,4vw,32px)}
+#library input,select{font:inherit;padding:10px;border:1px solid #c8d8ce;border-radius:10px;max-width:100%;color:inherit;background:white}
+#search{flex:1;min-width:0}
+#library label{display:flex;gap:10px;margin:0;padding:10px 0;border-bottom:1px solid #edf1eb;font-weight:400;align-items:center;cursor:pointer}
+#library label small{margin-left:auto;text-align:right}
+#library input[type=checkbox]{accent-color:#185640;width:18px;height:18px;flex:none}
+#library summary{padding:12px;background:#f2f5e8;border-radius:10px}
+a{color:#185640}#library .row{flex-wrap:wrap}
+</style>
+</head><body><main>
+<header><strong>⚘ 초록노트　<small>조경기사 필기</small></strong><button id="review">오답 노트</button></header>
+<div id="hero">
+<svg viewBox="0 0 520 220" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<defs><g id="tree"><path fill="#8fb97c" d="M0 0Q-42 0 0-100Q42 0 0 0"/><path stroke="#194e3a" stroke-width="3" d="M0 10V-65M0-29l-12-14M0-18l13-16"/></g></defs>
+<circle cx="365" cy="85" r="49" fill="#f9ce79"/>
+<path fill="#407c5b" d="M80 220Q260 27 365 112Q450 45 520 70V220"/>
+<path fill="#70a573" d="M0 220Q170 92 330 150Q380 175 520 98V220"/>
+<use href="#tree" transform="translate(222 155) scale(.8)"/><use href="#tree" transform="translate(261 155) scale(1.15)"/>
+<path fill="#b6d58a" d="M40 220Q220 126 520 171V220"/>
+<path fill="#fff0bd" d="M326 151C465 174 263 168 197 220H340C299 197 490 160 326 151"/>
+<path fill="#275f49" d="M345 220Q465 145 520 158V220"/>
+<use href="#tree" transform="translate(445 176) scale(1.2)"/><use href="#tree" transform="translate(491 172) scale(1.6)"/>
+</svg>
+<div><span>조경기사 필기　 /　 입문 1주차</span><h1>하루 한 과목, 다시 시작하기</h1><p>개념 읽기 5분 · 교재 찾기 10분 · 문제 풀기 5분</p></div></div>
+<div class="row"><small id="sync" role="status">기록 불러오는 중…</small><button id="retry">지금 동기화</button></div>
+<details id="setup"><summary>휴대폰과 자동 동기화 설정</summary><p>공개 사이트에서는 이 기기에만 저장됩니다. 개인 Google 계정으로 한 번 배포한 뒤 같은 개인 주소를 모든 기기에서 여세요.</p><a href="https://github.com/krimafie/krimafie/blob/main/SYNC.md" target="_blank" rel="noopener">설정 안내 열기 ↗</a></details>
+<details><summary>기록 백업 및 옮기기</summary><button id="backup">기록 내려받기</button><label>기록 가져오기 <input id="restore" style="max-width:100%" type="file" accept=".json"></label></details>
+<div id="warn" role="status"></div>
+<section><aside><div class="row"><b>첫 주 학습 순서</b><small id="count"></small></div><progress max="6"></progress><nav></nav><hr><b>조경관리론 · 교재 수업</b><div id="extra"></div><a href="#library">전체 목차 보기 ↓</a><hr><b>7일차 · 복습</b><small style="display:block">오답을 다시 풀고, 책을 덮은 채 과목별 핵심을 한 문장씩 말해 보세요.</small></aside>
+<article></article></section>
+<article id="library">
+<div class="row"><h2>필기정복 · 교재 목차</h2><b id="readCount"></b></div>
+<p>읽은 항목에 표시하세요. 검색은 여섯 과목 전체에서 찾습니다.</p>
+<div class="row"><select aria-label="교재 과목" id="subject"></select><input id="search" type="search" placeholder="예) 전정, 토공량" aria-label="전체 목차 검색"></div>
+<details><summary>조경관리론 PDF 연결하기</summary>
+<p>가지고 있는 160쪽 스캔 파일을 선택하면 해당 PDF 쪽수를 눌러 새 탭에서 열 수 있습니다. 파일은 전송되지 않으며 새로고침하면 다시 선택해야 합니다.</p>
+<input type="file" id="scan" accept="application/pdf"></details>
+<div id="chapters"></div><hr>
+<small>기출문제 시작 쪽　조경기사 1151쪽 · 조경산업기사 1401쪽</small>
+</article>
+<footer><small>필기정복 개정12판과 함께 쓰는 개인 학습장 · 자체 제작 연습문제</small><small>기기를 바꾸기 전에 저장 상태를 확인하세요</small></footer>
+</main>
+<script>
+// 과목, 제목, 설명, 교재 검색어, 실습, [문제, 선택지, 정답 번호(1부터), 해설]
+const lessons=[
+['조경계획','학생들은 왜 잔디밭을 가로지를까?','동선은 사람이 이동하는 경로입니다. 캠퍼스 잔디밭에 생긴 지름길은 이용자가 선호하는 길을 보여 줍니다. 언제, 어디로, 몇 명이 이동하는지 조사하면 길을 새로 만들지 판단할 근거가 생깁니다.','이용행태 · 동선계획','등교할 때 걷는 길을 그려 보고 사람과 차가 만나는 곳에 표시하세요.',
+['실제로 학생들이 어떤 길을 택하는지 알아보는 방법은?','토양 산도 측정|시간대별 이동 경로 관찰|나무 높이 측정|포장재 가격 비교',2,'이동 경로와 통행량을 직접 기록하면 이용행태를 파악할 수 있습니다.'],
+['보행자와 차량의 충돌 위험을 줄이는 계획은?','주차장 출입구에 벤치 배치|교차 지점에 높은 생울타리 설치|보행로와 차도 분리|횡단 거리 늘리기',3,'동선을 분리하면 충돌 기회가 줄어듭니다. 교차가 필요한 곳은 시야도 확보합니다.']],
+['조경설계','도면 속 1cm는 실제로 얼마일까?','축척 1:500은 도면 길이의 500배가 실제 길이라는 뜻입니다. 도면 1cm는 실제 500cm, 즉 5m입니다. 길이를 계산한 뒤 단위를 맞추세요.','축척 · 평면도','1:500으로 길이 20m인 산책로를 종이에 그려 보세요. 정답은 4cm입니다.',
+['1:500 도면에서 6cm인 길의 실제 길이는?','3m|6m|30m|300m',3,'6 × 500 = 3,000cm이고 100으로 나누면 30m입니다.'],
+['실제 10m인 길을 1:200으로 그리면?','5cm|2cm|10cm|20cm',1,'10m를 1,000cm로 바꾸고 200으로 나누면 5cm입니다.']],
+['조경식재','겨울에도 잎이 남는 나무는?','잎을 유지하는 방식에 따라 상록수와 낙엽수로, 잎 모양에 따라 침엽수와 활엽수로 구분합니다. 소나무는 상록침엽수, 단풍나무는 낙엽활엽수입니다. 동백나무는 상록활엽수입니다.','상록수 · 낙엽수','교재 수목 사진에서 소나무와 동백나무의 잎 모양을 비교하세요.',
+['동백나무의 분류는?','낙엽침엽수|상록침엽수|낙엽활엽수|상록활엽수',4,'동백나무는 넓은 잎을 지니고 겨울에도 푸릅니다.'],
+['여름에는 그늘을 만들고 겨울에는 햇빛을 들이기에 적합한 나무는?','소나무|단풍나무|동백나무|향나무',2,'단풍나무는 가을에 잎이 떨어져 겨울에 햇빛을 더 많이 통과시킵니다.']],
+['조경시공구조학','화단에 흙이 얼마나 필요할까?','직육면체 모양의 흙 부피는 가로 × 세로 × 두께입니다. 두께 20cm는 0.2m입니다. 면적(m²)에 두께(m)를 곱하면 부피(m³)가 됩니다. 여기서는 다짐과 손실을 제외합니다.','토공 · 토량 계산','가로 5m, 세로 2m인 화단에 흙을 20cm 깔 때 필요한 부피를 계산하세요.',
+['5m × 2m인 화단에 흙을 20cm 깔 때 부피는?','2m³|10m³|20m³|200m³',1,'5 × 2 × 0.2 = 2m³입니다.'],
+['면적 30m²에 자갈을 5cm 깔 때 이론상 부피는?','150m³|15m³|0.15m³|1.5m³',4,'5cm는 0.05m이므로 30 × 0.05 = 1.5m³입니다.']],
+['조경관리론','물을 줬는데도 나무가 시드는 이유는?','뿌리도 호흡합니다. 흙의 틈인 공극이 오랫동안 물로 차면 산소 공급이 어려워집니다. 시들음은 건조와 과습 모두에서 나타날 수 있어 뿌리 주변의 수분과 배수 상태를 먼저 확인합니다.','관수 · 배수 · 멀칭','교재에서 멀칭을 찾아보세요. 흙 표면을 덮어 수분 증발과 잡초 발생을 줄이는 방법입니다.',
+['비가 온 뒤 화단에 물이 오래 고이고 식물이 시든다면 먼저 확인할 것은?','꽃의 색|비료 가격|배수 상태|수목 이름표',3,'물이 빠지지 않으면 뿌리가 산소 부족을 겪을 수 있습니다.'],
+['나무껍질 조각으로 토양 표면을 덮는 주된 효과는?','수분 증발 감소|뿌리 호흡 차단|토양 공극 제거|햇빛 반사 완전 차단',1,'멀칭은 흙에서 수분이 날아가는 것을 줄이고 잡초 생장을 억제합니다.']],
+['조경사','정원의 모양으로 시대 읽기','프랑스 정형식 정원은 중심축과 좌우 대칭이 뚜렷합니다. 베르사유가 대표적입니다. 영국 풍경식 정원은 곡선형 호수와 넓은 잔디밭으로 자연스러운 풍경을 연출합니다. 스투어헤드가 대표적입니다.','베르사유 · 영국 풍경식','두 정원의 사진이나 평면도를 찾아 직선과 곡선을 손가락으로 따라가 보세요.',
+['베르사유 정원의 대표적 구성 원리는?','불규칙한 숲길만 사용|중심축과 대칭|축선 배제|자연형 호수 중심의 구성',2,'프랑스 정형식은 축선과 기하학적 배치가 특징입니다.'],
+['스투어헤드와 가장 관련 깊은 양식은?','프랑스 정형식|일본 고산수식|이탈리아 노단식|영국 풍경식',4,'스투어헤드는 호수와 숲이 그림처럼 펼쳐지는 영국 풍경식 정원입니다.']]
+]
+const book=[
+ [
+  "조경사",
+  [
+   [
+    "서양 조경사",
+    [
+     [
+      "고대 조경",
+      48
+     ],
+     [
+      "① 고대 서부아시아",
+      48
+     ],
+     [
+      "② 고대 이집트",
+      49
+     ],
+     [
+      "③ 고대 그리스",
+      52
+     ],
+     [
+      "④ 고대 로마",
+      55
+     ],
+     [
+      "중세 조경",
+      59
+     ],
+     [
+      "① 중세 서구",
+      59
+     ],
+     [
+      "② 중세 이슬람 세계",
+      61
+     ],
+     [
+      "르네상스 조경",
+      67
+     ],
+     [
+      "① 이탈리아",
+      67
+     ],
+     [
+      "② 프랑스",
+      72
+     ],
+     [
+      "③ 영국 정형식 정원",
+      77
+     ],
+     [
+      "④ 기타 유럽 국가",
+      80
+     ],
+     [
+      "근대와 현대 조경",
+      84
+     ],
+     [
+      "① 18C 영국의 자연풍경식",
+      84
+     ],
+     [
+      "② 영국 풍경식 정원의 영향",
+      89
+     ],
+     [
+      "③ 19C 조경",
+      91
+     ],
+     [
+      "④ 20C 조경",
+      97
+     ]
+    ]
+   ],
+   [
+    "중국 조경사",
+    [
+     [
+      "중국정원의 특징",
+      124
+     ],
+     [
+      "시대별 조경특징",
+      127
+     ],
+     [
+      "① 은(殷)시대",
+      127
+     ],
+     [
+      "② 주(周)시대",
+      127
+     ],
+     [
+      "③ 진(秦)시대",
+      127
+     ],
+     [
+      "④ 한(漢)시대",
+      127
+     ],
+     [
+      "⑤ 삼국(三國)시대",
+      128
+     ],
+     [
+      "⑥ 진(東晋)시대",
+      128
+     ],
+     [
+      "⑦ 남·북조(南·北朝)시대",
+      129
+     ],
+     [
+      "⑧ 수(隋)시대",
+      129
+     ],
+     [
+      "⑨ 당(唐)시대",
+      129
+     ],
+     [
+      "⑩ 송대(宋代)",
+      131
+     ],
+     [
+      "⑪ 금(金)시대",
+      133
+     ],
+     [
+      "⑫ 원(元)시대",
+      133
+     ],
+     [
+      "⑬ 명(明)시대",
+      134
+     ],
+     [
+      "⑭ 청(淸)시대",
+      136
+     ]
+    ]
+   ],
+   [
+    "일본 조경사",
+    [
+     [
+      "일본정원의 특징",
+      143
+     ],
+     [
+      "시대별 조경의 특징",
+      144
+     ],
+     [
+      "① 상고(上古)시대",
+      144
+     ],
+     [
+      "② 아스카(飛鳥)시대",
+      144
+     ],
+     [
+      "③ 나라(奈良)시대",
+      145
+     ],
+     [
+      "④ 헤이안(平安)시대 전기",
+      146
+     ],
+     [
+      "⑤ 가마꾸라바쿠후(鎌倉幕府)시대",
+      148
+     ],
+     [
+      "⑥ 남북조시대",
+      149
+     ],
+     [
+      "⑦ 무로마찌(室町)시대",
+      150
+     ],
+     [
+      "⑧ 모모야마(桃山)시대",
+      152
+     ],
+     [
+      "⑨ 에도(江戶)시대",
+      153
+     ],
+     [
+      "⑩ 메이지(明治)시대",
+      158
+     ]
+    ]
+   ],
+   [
+    "한국 조경사",
+    [
+     [
+      "총론",
+      164
+     ],
+     [
+      "원시 및 고대의 조경",
+      171
+     ],
+     [
+      "① 고조선시대",
+      171
+     ],
+     [
+      "② 삼국시대",
+      171
+     ],
+     [
+      "③ 통일신라",
+      174
+     ],
+     [
+      "④ 발해",
+      178
+     ],
+     [
+      "중세(中世)의 정원 - 고려시대",
+      179
+     ],
+     [
+      "① 총론",
+      179
+     ],
+     [
+      "② 궁궐조경",
+      179
+     ],
+     [
+      "③ 객관(客館)의 정원",
+      182
+     ],
+     [
+      "④ 민간정원",
+      182
+     ],
+     [
+      "⑤ 사원(寺院)의 정원",
+      184
+     ],
+     [
+      "⑥ 정원의 주요 구성요소",
+      185
+     ],
+     [
+      "⑦ 고려시대의 조경식물",
+      186
+     ],
+     [
+      "근세(近世)의 정원 - 조선시대",
+      187
+     ],
+     [
+      "① 총론",
+      187
+     ],
+     [
+      "② 궁궐정원",
+      187
+     ],
+     [
+      "③ 객관의 정원",
+      196
+     ],
+     [
+      "④ 민간정원",
+      197
+     ],
+     [
+      "⑤ 서원조경",
+      208
+     ],
+     [
+      "⑥ 누원(樓苑)",
+      211
+     ],
+     [
+      "⑦ 사찰(寺刹)정원",
+      212
+     ],
+     [
+      "⑧ 조경문헌",
+      214
+     ],
+     [
+      "20C 현대조경",
+      216
+     ]
+    ]
+   ]
+  ]
+ ],
+ [
+  "조경계획",
+  [
+   [
+    "조경계획일반",
+    [
+     [
+      "조경의 정의 및 조경가의 역할",
+      228
+     ],
+     [
+      "조경대상 및 타분야와의 관계",
+      229
+     ]
+    ]
+   ],
+   [
+    "조경계획",
+    [
+     [
+      "조경계획의 과정",
+      235
+     ],
+     [
+      "자연환경조사분석",
+      238
+     ],
+     [
+      "① 지형 및 지질조사",
+      238
+     ],
+     [
+      "② 기후조사",
+      240
+     ],
+     [
+      "③ 토양조사",
+      241
+     ],
+     [
+      "④ 수문조사",
+      244
+     ],
+     [
+      "⑤ 생태조사",
+      244
+     ],
+     [
+      "⑥ 경관조사",
+      249
+     ],
+     [
+      "⑦ 리모트센싱에 의한 환경조사",
+      253
+     ],
+     [
+      "인문·사회환경조사",
+      253
+     ],
+     [
+      "분석의 종합 및 평가",
+      255
+     ],
+     [
+      "계획의 접근방법",
+      256
+     ],
+     [
+      "① 물리·생태적 접근",
+      256
+     ],
+     [
+      "② 시각·미학적 접근",
+      257
+     ],
+     [
+      "③ 사회행태적 접근",
+      262
+     ],
+     [
+      "대안작성 및 기본계획",
+      265
+     ],
+     [
+      "환경영향평가",
+      269
+     ]
+    ]
+   ],
+   [
+    "부분별 조경계획",
+    [
+     [
+      "시설물 조경계획",
+      291
+     ],
+     [
+      "① 토지이용에 대한 법적 제한규정",
+      291
+     ],
+     [
+      "② 단독주거공간",
+      291
+     ],
+     [
+      "③ 집합주거공간",
+      293
+     ],
+     [
+      "④ 비주거용 건물의 정원",
+      298
+     ],
+     [
+      "공원녹지계획",
+      299
+     ],
+     [
+      "① 도시공원녹지계획",
+      299
+     ],
+     [
+      "② 자연공원계획",
+      319
+     ],
+     [
+      "레크리에이션 조경계획",
+      327
+     ],
+     [
+      "교통시설 조경계획",
+      347
+     ]
+    ]
+   ],
+   [
+    "조경계획 관련법규",
+    [
+     [
+      "국토기본법",
+      385
+     ],
+     [
+      "국토의 계획 및 이용에 관한 법률",
+      385
+     ],
+     [
+      "도시관리계획수립지침",
+      389
+     ],
+     [
+      "도시계획시설의 결정·구조 및 설치기준에          관한 규칙",
+      390
+     ],
+     [
+      "도시공원 및 녹지 등에 관한 법률",
+      392
+     ],
+     [
+      "자연공원법",
+      397
+     ],
+     [
+      "건축법",
+      399
+     ],
+     [
+      "조경기준",
+      400
+     ],
+     [
+      "자연환경보전법",
+      403
+     ],
+     [
+      "환경정책기본법",
+      407
+     ],
+     [
+      "환경영향평가법",
+      408
+     ]
+    ]
+   ]
+  ]
+ ],
+ [
+  "조경설계",
+  [
+   [
+    "설계의 기초",
+    [
+     [
+      "제도의 기초",
+      410
+     ],
+     [
+      "선",
+      410
+     ],
+     [
+      "치수선의 사용",
+      412
+     ],
+     [
+      "설계기호 및 표현기법",
+      414
+     ],
+     [
+      "기타 제도 사항",
+      416
+     ]
+    ]
+   ],
+   [
+    "조경설계과정",
+    [
+     [
+      "조경설계",
+      430
+     ],
+     [
+      "기본설계",
+      431
+     ],
+     [
+      "실시설계",
+      433
+     ]
+    ]
+   ],
+   [
+    "경관분석",
+    [
+     [
+      "경관분석의 분류",
+      442
+     ],
+     [
+      "경관의 표현",
+      444
+     ],
+     [
+      "① 경관 이미지",
+      444
+     ],
+     [
+      "② 경관 선호도",
+      445
+     ],
+     [
+      "경관분석방법 및 유형",
+      446
+     ],
+     [
+      "경관분석의 접근방식",
+      449
+     ],
+     [
+      "① 생태학적 접근",
+      449
+     ],
+     [
+      "② 형식미학적 접근",
+      451
+     ],
+     [
+      "③ 정신물리학적 접근",
+      458
+     ],
+     [
+      "④ 심리학적 접근",
+      459
+     ],
+     [
+      "⑤ 기호학적 접근",
+      460
+     ],
+     [
+      "⑥ 현상학적 접근",
+      461
+     ],
+     [
+      "⑦ 경제학적 접근",
+      462
+     ],
+     [
+      "경관평가 수행기법",
+      462
+     ]
+    ]
+   ],
+   [
+    "조경미학",
+    [
+     [
+      "디자인 요소",
+      474
+     ],
+     [
+      "① 점",
+      474
+     ],
+     [
+      "② 선",
+      474
+     ],
+     [
+      "③ 방향",
+      475
+     ],
+     [
+      "④ 형태",
+      476
+     ],
+     [
+      "⑤ 질감",
+      476
+     ],
+     [
+      "색채이론",
+      477
+     ],
+     [
+      "디자인 원리 및 형태구성",
+      485
+     ],
+     [
+      "① 조화",
+      485
+     ],
+     [
+      "② 통일과 변화",
+      485
+     ],
+     [
+      "③ 균형",
+      486
+     ],
+     [
+      "④ 율동",
+      487
+     ],
+     [
+      "⑤ 축",
+      488
+     ],
+     [
+      "⑥ 강조",
+      488
+     ],
+     [
+      "환경미학",
+      488
+     ],
+     [
+      "① 시야의 척도",
+      488
+     ],
+     [
+      "② 시지각의 특성",
+      488
+     ],
+     [
+      "③ 연속경관",
+      489
+     ],
+     [
+      "④ 부각, 앙각, 응시, 착시",
+      489
+     ],
+     [
+      "⑤ 공간의 한정 형태",
+      491
+     ],
+     [
+      "⑥ 공간의 개방감과 폐쇄감",
+      492
+     ],
+     [
+      "⑦ 공간과 거리감",
+      493
+     ]
+    ]
+   ],
+   [
+    "조경시설물의 설계",
+    [
+     [
+      "운동시설 설계",
+      505
+     ],
+     [
+      "놀이시설물 설계",
+      507
+     ],
+     [
+      "휴게시설물 설계",
+      512
+     ],
+     [
+      "경관조명시설물 설계",
+      514
+     ],
+     [
+      "수경시설물 설계",
+      521
+     ],
+     [
+      "각종 포장설계",
+      526
+     ],
+     [
+      "안내표지시설의 설계",
+      531
+     ],
+     [
+      "기타 시설물의 설계",
+      532
+     ]
+    ]
+   ]
+  ]
+ ],
+ [
+  "조경식재",
+  [
+   [
+    "식재일반",
+    [
+     [
+      "식재의 의의",
+      556
+     ],
+     [
+      "식재의 효과와 이용",
+      557
+     ],
+     [
+      "배식원리",
+      562
+     ],
+     [
+      "경관조성식재",
+      566
+     ]
+    ]
+   ],
+   [
+    "식재계획 및 설계",
+    [
+     [
+      "설계일반",
+      577
+     ],
+     [
+      "기능식재",
+      578
+     ],
+     [
+      "① 차폐식재",
+      578
+     ],
+     [
+      "② 가로막기식재",
+      580
+     ],
+     [
+      "③ 녹음식재",
+      581
+     ],
+     [
+      "④ 방음식재",
+      582
+     ],
+     [
+      "⑤ 방풍식재",
+      584
+     ],
+     [
+      "⑥ 방화식재",
+      585
+     ],
+     [
+      "⑦ 방설식재",
+      586
+     ],
+     [
+      "⑧ 지피식재",
+      587
+     ],
+     [
+      "부분별 식재설계",
+      590
+     ],
+     [
+      "① 주택정원",
+      590
+     ],
+     [
+      "② 도시조경",
+      590
+     ],
+     [
+      "③ 도로조경",
+      593
+     ],
+     [
+      "④ 공장조경",
+      598
+     ],
+     [
+      "⑤ 학교조경",
+      601
+     ],
+     [
+      "⑥ 단지식재",
+      602
+     ],
+     [
+      "⑦ 임해매립지조경",
+      604
+     ],
+     [
+      "⑧ 경사면식재",
+      606
+     ],
+     [
+      "⑨ 화단식재",
+      607
+     ],
+     [
+      "실내조경과 식재설계",
+      609
+     ]
+    ]
+   ],
+   [
+    "조경식물재료",
+    [
+     [
+      "조경수목의 명명법",
+      625
+     ],
+     [
+      "조경수목의 분류",
+      626
+     ],
+     [
+      "조경식물의 생리·생태적 특성",
+      634
+     ],
+     [
+      "조경식물의 내환경성",
+      644
+     ],
+     [
+      "조경수목의 학명",
+      650
+     ]
+    ]
+   ],
+   [
+    "조경식물의 생태와 식재",
+    [
+     [
+      "식물군락",
+      673
+     ],
+     [
+      "개체군의 생태",
+      676
+     ],
+     [
+      "군집의 생태",
+      678
+     ],
+     [
+      "식생조사",
+      679
+     ],
+     [
+      "군락식재 설계",
+      683
+     ]
+    ]
+   ],
+   [
+    "식재공사",
+    [
+     [
+      "수목의 조건 및 규격",
+      690
+     ],
+     [
+      "수목의 이식시기",
+      692
+     ],
+     [
+      "수목의 이식공사",
+      693
+     ],
+     [
+      "잔디 및 지피식재",
+      702
+     ],
+     [
+      "옥상조경 및 벽면조경",
+      713
+     ],
+     [
+      "생태환경 복원공사",
+      721
+     ],
+     [
+      "① 환경복원녹화",
+      721
+     ],
+     [
+      "② 비탈면 녹화설계",
+      722
+     ],
+     [
+      "③ 생태계 복원공사",
+      725
+     ],
+     [
+      "④ 자연형 하천",
+      728
+     ],
+     [
+      "⑤ 인공습지 및 생태연못",
+      729
+     ],
+     [
+      "⑥ 생태통로 및 어도",
+      730
+     ],
+     [
+      "⑦ 훼손지 복구",
+      730
+     ],
+     [
+      "⑧ 생물서식공간 조성",
+      731
+     ],
+     [
+      "⑨ 생태계 이전",
+      732
+     ],
+     [
+      "⑩ 자연환경림",
+      732
+     ]
+    ]
+   ]
+  ]
+ ],
+ [
+  "조경시공구조학",
+  [
+   [
+    "시공의 개요",
+    [
+     [
+      "조경시공재료",
+      746
+     ],
+     [
+      "시방서",
+      748
+     ],
+     [
+      "공사계약 및 시공방식",
+      749
+     ],
+     [
+      "공사관리",
+      756
+     ],
+     [
+      "공정표",
+      761
+     ]
+    ]
+   ],
+   [
+    "조경시공 일반",
+    [
+     [
+      "공사준비",
+      776
+     ],
+     [
+      "토양 및 토질",
+      777
+     ],
+     [
+      "지형 및 시공측량",
+      786
+     ],
+     [
+      "정지 및 표토복원",
+      799
+     ],
+     [
+      "가설공사",
+      801
+     ]
+    ]
+   ],
+   [
+    "공종별 조경시공",
+    [
+     [
+      "토공 및 지반공사",
+      813
+     ],
+     [
+      "운반 및 기계화시공",
+      819
+     ],
+     [
+      "콘크리트공사",
+      820
+     ],
+     [
+      "목공사",
+      832
+     ],
+     [
+      "석공사",
+      836
+     ],
+     [
+      "조적공사",
+      842
+     ],
+     [
+      "기타공사",
+      844
+     ]
+    ]
+   ],
+   [
+    "조경시설공사",
+    [
+     [
+      "포장공사",
+      872
+     ],
+     [
+      "급·관수시설공사",
+      875
+     ],
+     [
+      "배수시설공사",
+      879
+     ],
+     [
+      "순환로 공사설계",
+      887
+     ]
+    ]
+   ],
+   [
+    "조경적산",
+    [
+     [
+      "수량산출 및 품셈",
+      911
+     ],
+     [
+      "① 개요",
+      911
+     ],
+     [
+      "② 토공량",
+      916
+     ],
+     [
+      "③ 운반 및 기계",
+      919
+     ],
+     [
+      "④ 콘크리트량",
+      923
+     ],
+     [
+      "⑤ 목재량",
+      925
+     ],
+     [
+      "⑥ 석재량",
+      925
+     ],
+     [
+      "⑦ 벽돌량",
+      926
+     ],
+     [
+      "⑧ 수목 및 잔디",
+      927
+     ],
+     [
+      "⑨ 조경구조물",
+      929
+     ],
+     [
+      "공사비 산출",
+      930
+     ]
+    ]
+   ],
+   [
+    "기본구조역학",
+    [
+     [
+      "구조설계의 개념과 과정",
+      955
+     ],
+     [
+      "힘과 모멘트",
+      955
+     ],
+     [
+      "구조물",
+      959
+     ],
+     [
+      "부재의 선택과 크기결정",
+      961
+     ],
+     [
+      "① 보의 종류",
+      961
+     ],
+     [
+      "② 내·외응력의 종류",
+      963
+     ],
+     [
+      "③ 단면의 성질",
+      966
+     ],
+     [
+      "④ 보의 설계",
+      967
+     ],
+     [
+      "⑤ 장·단주의 설계",
+      969
+     ],
+     [
+      "⑥ 담장의 구조설계",
+      972
+     ],
+     [
+      "⑦ 옹벽의 안전성검토",
+      973
+     ]
+    ]
+   ]
+  ]
+ ],
+ [
+  "조경관리론",
+  [
+   [
+    "조경관리의 운영",
+    [
+     [
+      "조경관리의 의의와 기능",
+      992
+     ],
+     [
+      "운영관리",
+      993
+     ]
+    ]
+   ],
+   [
+    "이용관리계획",
+    [
+     [
+      "이용자관리",
+      1000
+     ],
+     [
+      "주민참가",
+      1003
+     ],
+     [
+      "레크리에이션 관리",
+      1005
+     ],
+     [
+      "레크리에이션 수용능력",
+      1010
+     ]
+    ]
+   ],
+   [
+    "조경식물관리",
+    [
+     [
+      "조경수목의 관리",
+      1022
+     ],
+     [
+      "① 정지 및 전정",
+      1022
+     ],
+     [
+      "② 시비",
+      1030
+     ],
+     [
+      "③ 관수",
+      1036
+     ],
+     [
+      "④ 멀칭",
+      1038
+     ],
+     [
+      "⑤ 월동관리",
+      1038
+     ],
+     [
+      "⑥ 지주목",
+      1038
+     ],
+     [
+      "⑦ 상처치료 및 외과수술",
+      1039
+     ],
+     [
+      "⑧ 조경수목의 생육장해",
+      1041
+     ],
+     [
+      "초화류의 유지관리",
+      1043
+     ],
+     [
+      "잔디관리 및 잡초관리",
+      1045
+     ],
+     [
+      "병·충해 관리",
+      1057
+     ],
+     [
+      "농약관리",
+      1077
+     ]
+    ]
+   ],
+   [
+    "시설물 유지관리",
+    [
+     [
+      "시설물 유지관리 개요",
+      1115
+     ],
+     [
+      "기반시설의 유지관리",
+      1116
+     ],
+     [
+      "① 포장관리",
+      1116
+     ],
+     [
+      "② 배수관리",
+      1121
+     ],
+     [
+      "③ 비탈면 관리",
+      1124
+     ],
+     [
+      "④ 옹벽",
+      1126
+     ],
+     [
+      "편익 및 유희시설의 유지관리",
+      1129
+     ],
+     [
+      "① 재료별 유지관리",
+      1129
+     ],
+     [
+      "② 편익시설별 유지관리",
+      1133
+     ],
+     [
+      "③ 유희시설유지관리",
+      1137
+     ],
+     [
+      "건축물의 유지관리",
+      1138
+     ]
+    ]
+   ]
+  ]
+ ]
+]
+const units=[
+['관리 3가지','벤치를 고치는 일과 예산을 짜는 일','유지관리는 시설과 식물의 상태를 돌보는 일, 운영관리는 예산과 인력을 배치하는 일, 이용관리는 사람들이 공간을 잘 이용하도록 돕는 일입니다. 무엇을 직접 관리하는지부터 보세요.',992,'992~993쪽의 관리 구분을 읽고 벤치 수리, 인력 배치, 탐방 안내를 각각 분류하세요.',
+['공원 수리비와 근무 인원을 배정하는 일은?','유지관리|운영관리|이용관리|식재설계',2,'예산과 조직을 다루는 운영관리입니다. 같은 벤치라도 직접 수리하면 유지관리입니다.'],
+['방문객의 선호를 조사해 숲 해설 프로그램을 기획했다면?','이용관리|유지관리|토공사|재료검사',1,'이용자의 요구에 맞추어 참여 기회를 마련하는 이용관리입니다.']],
+['이용지도','표지판의 목적을 읽어 보세요','표지판이나 순회 안내는 이용지도 방법입니다. 목적은 녹지 보전, 안전과 질서 유지, 유용한 이용 안내 등으로 구분합니다. 표지판에 어떤 행동을 유도하는 말이 있는지 살펴보세요.',1000,'1000쪽 표에서 꽃을 꺾지 말라는 안내와 산책로 지도의 목적을 비교하세요.',
+['야생화 채취 금지 안내의 주된 목적은?','예산 절감|장비 교체|녹지 보전|노선 측량',3,'식물 훼손을 막아 녹지를 보호합니다.'],
+['안내소에서 산책 코스와 소요 시간을 알려 주는 이유는?','배수 개선|이용자의 경로 선택 지원|비료량 산정|시설 수명 측정',2,'경로 정보는 이용자가 원하는 활동을 선택하도록 돕습니다.']],
+['관수와 수분','식물이 쓰는 물을 어떻게 셀까?','관수는 물을 주는 일입니다. 흙 표면에서 물이 날아가는 증발과 식물에서 수증기가 나오는 증산을 합쳐 증발산이라고 합니다. 증발산량은 물의 깊이로 나타낼 수 있어요.',1036,'1036쪽 하단의 관수 부분을 읽고 ET 옆에 증발과 증산을 적으세요. 1m² 위에 물 1mm를 채우면 1L입니다.',
+['증발산량(ET)에 포함되는 두 과정은?','강수와 관수|침투와 유출|응결과 결빙|증발과 증산',4,'토양 등의 증발과 식물의 증산으로 빠져나간 물을 합칩니다.'],
+['10m²에서 증발산량이 2mm라면 손실된 물의 양은?','2L|5L|20L|200L',3,'1m²당 2L씩 총 20L입니다. 실제 관수량은 강우와 토양 수분 등도 고려합니다.']],
+['예방관리','고장 전에 무엇을 확인할까?','예방관리는 고장이 나기 전에 마모와 파손 가능성을 살피고 계획에 따라 손보는 일입니다. 보도를 점검할 때는 포장 상태와 함께 배수시설 및 지하 매설물도 고려합니다.',1116,'1116쪽의 예방관리와 포장관리 항목을 읽고 비 온 뒤 보도에서 확인할 두 가지를 적으세요.',
+['예방관리에 해당하는 작업은?','마모 부품을 정기 점검해 고장 전에 교체|고장 신고 후에만 수리|파손 뒤에만 복구|사고 뒤에만 조사',1,'정기 점검과 계획 교체로 문제가 생길 가능성을 줄입니다.'],
+['비가 올 때마다 보도에 물이 고인다면 먼저 살펴볼 곳은?','벤치 등받이|수목 명찰|공원 안내도|빗물받이와 배수로',4,'보도에 설치된 배수시설이 막혔는지 확인하는 것이 원인 파악에 도움이 됩니다.']]
+]
+const all=[...lessons,...units]
+const refs=['사회행태적 접근 262쪽','제도의 기초 410쪽','조경수목의 분류 626쪽','토공량 916쪽','관수 1036쪽 · 멀칭 1038쪽','프랑스 72쪽 · 영국 자연풍경식 84쪽']
+const $=s=>document.querySelector(s), key='greenStudy1'
+let state={answers:{},notes:{},day:0}
+function warning(){$('#warn').textContent='브라우저 저장소를 사용할 수 없습니다. 메모를 별도로 보관하세요.'}
+if(!window.google?.script?.run)try{state=JSON.parse(localStorage.getItem(key))||state}catch{warning()}
+const ids=i=>all[i].slice(5).map((_,j)=>i+'-'+j)
+const wrong=()=>all.flatMap((_,i)=>ids(i)).filter(id=>state.answers[id]===false)
+const done=i=>ids(i).every(id=>id in state.answers)
+const panel=$('article')
+function refresh(){
+ const n=lessons.filter((_,i)=>done(i)).length
+ $('#count').textContent=n+' / 6 학습'
+ $('progress').value=n
+ $('#review').textContent='오답 노트 · '+wrong().length
+ $('#extra').innerHTML=units.map(([name],i)=>`<button class="${state.day===6+i?'active':''}" onclick="openDay(${6+i})"><i>${done(6+i)?'✓':'0'+(i+1)}</i>${name}</button>`).join('')
+ $('nav').innerHTML=lessons.map(([name],i)=>`<button class="${i===state.day?'active':''}" onclick="openDay(${i})"><i>${done(i)?'✓':'0'+(i+1)}</i>${name}</button>`).join('')
+}
+function move(){panel.scrollIntoView({block:'nearest'})}
+function openDay(i,scroll=true,loading=false){
+ state.day=i;if(!loading)save();refresh()
+ const [name,title,body,terms,task]=all[i]
+ const detail=i>=6
+ panel.innerHTML=`<div class="tag">${detail?'관리론 0'+(i-5):'DAY 0'+(i+1)}　·　${name}</div><h2>${title}</h2><p>${body}</p><div class="tip"><b>${detail?page(terms):refs[i]}</b><br><b>${detail?'읽기 활동':terms}</b><br>${task}</div><label for="note">나의 교재 메모</label><textarea id="note" maxlength="2000" rows="2" placeholder="예) p.__  오늘 알게 된 내용을 내 말로 적어 보세요."></textarea><hr><div class="row"><small>기초 확인 · ${ids(i).length}문제</small><button class="primary" id="go">${done(i)?'다시 풀기':'문제 풀기'} →</button></div>`
+ $('#note').value=state.notes[i]||''
+ $('#note').oninput=e=>{state.notes[i]=e.target.value;save()}
+ $('#go').onclick=()=>quiz(ids(i),false)
+ $('#subject').value=detail?5:[1,2,3,4,5,0][i]
+ $('#search').value=''
+ renderBook()
+ if(scroll)panel.scrollIntoView()
+}
+$('#review').onclick=()=>quiz(wrong(),true)
+function quiz(list,review,j=0,score=0){
+ const back=()=>openDay(state.day)
+ if(j===list.length){
+ const extra=!review&&state.day>=6
+ const next=all.findIndex((_,i)=>(i>=6)===extra&&!done(i))
+ panel.innerHTML=`<h2>${list.length?'이번 풀이에서 '+list.length+'문제 중 '+score+'문제 정답':'복습할 오답이 없습니다'}</h2><p>${wrong().length?'틀린 '+wrong().length+'문제를 오답 노트에 모았어요.':extra?(next<0?'관리론 네 수업을 모두 마쳤어요.':'다음 관리론 수업을 이어가세요.'):next<0?'첫 주 학습 완료! 메모를 보며 핵심 개념을 설명해 보세요.':'다음 공부 시간에 새 과목을 시작해 보세요.'}</p><div class="row"><button id="back">학습으로</button><button class="primary" id="again">${wrong().length?'오답 다시 풀기':next<0?'입문 첫날로':'다음 학습'} →</button></div>`
+ $('#back').onclick=back
+ $('#again').onclick=()=>wrong().length?quiz(wrong(),true):openDay(Math.max(0,next))
+ move();return
+ }
+ const id=list[j],[i,k]=id.split('-').map(Number)
+ const [q,options,answer,why]=all[i][5+k]
+ panel.innerHTML=`<div class="row"><b>${review?'오답 복습 · ':''}${all[i][0]}　${j+1} / ${list.length}</b><button id="back">학습으로</button></div><hr><h3>${q}</h3><div id="choices">${options.split('|').map((v,x)=>`<button><i>${x+1}</i>${v}</button>`).join('')}</div><div id="feedback" aria-live="polite"></div>`
+ $('#back').onclick=back
+ const buttons=document.querySelectorAll('#choices button')
+ buttons.forEach((btn,x)=>btn.onclick=()=>{
+ const ok=x+1===answer
+ state.answers[id]=ok;save();refresh()
+ buttons.forEach(b=>b.disabled=true)
+ btn.className=ok?'yes':'no';buttons[answer-1].className='yes'
+ $('#feedback').innerHTML=`<div class="tip"><b>${ok?'정답입니다!':'정답은 '+answer+'번입니다.'}</b><br>${why}</div><button class="primary" id="next">${j+1===list.length?'결과 보기':'다음 문제'} →</button>`
+ $('#next').onclick=()=>quiz(list,review,j+1,score+Number(ok))
+ move()
+ })
+ move()
+}
+let pdf=''
+function page(n){
+ if(n<992||n>1150)return n+'쪽'
+ const label='PDF '+(n-990)+'쪽'
+ return n+'쪽 · '+(pdf?`<a href="${pdf}#page=${n-990}" target="_blank" rel="noopener">${label}</a>`:label)
+}
+state.read??={}
+const subject=$('#subject'),search=$('#search')
+subject.innerHTML=book.map(([name],i)=>`<option value="${i}">${i+1}. ${name}</option>`).join('')
+function renderBook(){
+ const query=search.value.trim().replaceAll(' ','')
+ let html='',total=0,read=0
+ book.forEach(([name,chapters],i)=>{
+ if(!query&&i!=subject.value)return
+ chapters.forEach(([title,rows],j)=>{
+ let content=''
+ rows.forEach(([term,n],k)=>{
+ if(![name,title,term,String(n)].some(t=>t.replaceAll(' ','').includes(query)))return
+ const id=[i,j,k].join('-')
+ total++
+ if(state.read[id])read++
+ content+=`<label><input type="checkbox" data-row="${id}" ${state.read[id]?'checked':''}><span>${term}</span><small>${page(n)}</small></label>`
+ })
+ if(content)html+=`<details ${query||j===0?'open':''}><summary>${query?name+' · ':''}${j+1}장　${title}</summary>${content}</details>`
+ })
+ })
+ $('#chapters').innerHTML=html||'<p>일치하는 항목이 없습니다.</p>'
+ $('#readCount').textContent=read+' / '+total+' 읽음'
+}
+$('#chapters').onchange=e=>{
+ state.read[e.target.dataset.row]=e.target.checked
+ save()
+ $('#readCount').textContent=document.querySelectorAll('#chapters :checked').length+' / '+document.querySelectorAll('#chapters input').length+' 읽음'
+}
+subject.onchange=()=>{search.value='';renderBook()}
+search.oninput=renderBook
+$('#scan').onchange=e=>{
+ const file=e.target.files[0]
+ if(!file)return
+ if(pdf)URL.revokeObjectURL(pdf)
+ pdf=URL.createObjectURL(file)
+ renderBook()
+ if(state.day>=6&&$('#note'))$('.tip b').innerHTML=page(all[state.day][3])
+}
+
+const cloud=!!window.google?.script?.run
+let baseline={},version=null,busy=false,blocked=false,timer,ready=!cloud
+const statusText=text=>$('#sync').textContent=text
+function fields(source){
+ const out={day:source.day}
+ for(const group of ['answers','notes','read']){
+  for(const [id,v] of Object.entries(source[group]||{})) out[group+'.'+id]=v
+ }
+ return out
+}
+function unpack(data){
+ const out={day:0,answers:{},read:{},notes:{}}
+ for(const [name,v] of Object.entries(data)){
+  const [group,id]=name.split('.')
+  if(name==='day'&&Number.isInteger(v)&&v>=0&&v<10)out.day=v
+  else if(group==='notes'&&/^\d$/.test(id)&&typeof v==='string')out.notes[id]=v
+  else if(group==='read'&&/^\d-\d-\d+$/.test(id)&&typeof v==='boolean')out.read[id]=v
+  else if(group==='answers'&&/^\d-\d$/.test(id)&&typeof v==='boolean')out.answers[id]=v
+  else throw Error('잘못된 파일')
+ }
+ return out
+}
+function save(){
+ if(!cloud){try{localStorage.setItem(key,JSON.stringify(state))}catch{warning()}return}
+ if(!ready||blocked)return
+ statusText('저장 대기 중…')
+ clearTimeout(timer)
+ timer=setTimeout(sync,600)
+}
+function changes(){
+ const patch={}
+ for(const [key,v] of Object.entries(fields(state))){
+  if(baseline[key]!==v)patch[key]=[baseline[key]??null,v]
+ }
+ return patch
+}
+function sync(){
+ if(!cloud||busy||blocked)return
+ const patch=ready?changes():{}
+ busy=true
+ if(Object.keys(patch).length)statusText('저장 중…')
+ google.script.run.withFailureHandler(err=>{
+  busy=false
+  statusText('동기화 실패 · '+err.message+' · 다시 시도하세요')
+ }).withSuccessHandler(reply=>{
+  busy=false
+  if(reply.conflict){
+   blocked=true
+   statusText('같은 항목이 다른 기기에서 변경됐습니다. 이 기기 기록을 먼저 내려받은 후 새로고침하세요.')
+   return
+  }
+  if(!reply.same){
+   const pending=ready?changes():{}
+   const first=!ready
+   version=reply.version
+   baseline={day:0,...reply.fields}
+   const merged={...baseline}
+   for(const [k,[before,v]] of Object.entries(pending)){
+    if(patch[k]?.[1]===v)continue
+    if(!patch[k] && k!=='day' && (baseline[k]??null)!==before && baseline[k]!==v){
+     blocked=true
+     statusText('동시 수정 충돌 · 기록을 내려받은 뒤 새로고침하세요.')
+     return
+    }
+    merged[k]=v
+   }
+   if(!first && !pending.day)merged.day=baseline.day=state.day
+   state=unpack(merged)
+   ready=true
+   $('section').inert=$('#library').inert=false
+   if(first)openDay(state.day,false,true)
+   else{
+    refresh()
+    if($('#note')&&$('#note').value!==(state.notes[state.day]||''))$('#note').value=state.notes[state.day]||''
+    if($('#go'))$('#go').textContent=done(state.day)?'다시 풀기 →':'문제 풀기 →'
+    const opened=[...document.querySelectorAll('#chapters details')].map(d=>d.open)
+    renderBook()
+    document.querySelectorAll('#chapters details').forEach((d,i)=>d.open=opened[i])
+   }
+  }
+  if(Object.keys(changes()).length)save()
+  else statusText('✓ 동기화 완료')
+ }).syncStudy({version,patch})
+}
+$('#retry').onclick=sync
+$('#backup').onclick=()=>{
+ if(!ready)return
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}))
+ a.download='green-study.json'
+ a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+$('#restore').onchange=async e=>{
+ const file=e.target.files[0]
+ e.target.value=''
+ if(!file||!ready||blocked)return
+ try{
+  const raw=JSON.parse(await file.text())
+  if(!raw.answers||!raw.notes)throw Error()
+  const imported=unpack(fields(raw))
+  if(Object.values(imported.notes).some(v=>v.length>2000))throw Error()
+  if(!confirm('같은 항목은 파일 내용으로 바꿉니다. 계속할까요?'))return
+  for(const g of ['answers','notes','read'])Object.assign(state[g],imported[g])
+  openDay(imported.day)
+ }catch{alert('초록노트 JSON 파일과 메모 길이(2,000자 이내)를 확인하세요.')}
+}
+if(cloud){
+ $("#setup").hidden=true
+ $('section').inert=$('#library').inert=true
+ $('#review').onclick=()=>{if(ready)quiz(wrong(),true)}
+ sync()
+ window.addEventListener('online',sync)
+ window.addEventListener('focus',sync)
+ setInterval(()=>{if(!document.hidden)sync()},20000)
+ window.addEventListener('beforeunload',e=>{
+  if(ready&&(blocked||Object.keys(changes()).length)){e.preventDefault();e.returnValue=''}
+ })
+}else{
+ $('#retry').hidden=true
+ statusText('이 브라우저에만 저장')
+ openDay(state.day,false)
+}
+
+</script>
+</body></html>
